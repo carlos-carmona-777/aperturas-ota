@@ -1,7 +1,7 @@
 {
-  "version": 5,
+  "version": 6,
   "schema": 2,
-  "date": "2026-11-11",
+  "date": "2026-12-10",
   "files": {
     "blancas.ar.json": {
       "path": "archivos/blancas.ar-4da5df647d95.bin",
@@ -44,9 +44,9 @@
       "bytes": 142196
     },
     "blancas.json": {
-      "path": "archivos/blancas-09412535f4eb.bin",
-      "sha256": "09412535f4eb2810d47e21030bdc1e6ebd8015a3871bca0a2b523cf2834c3aef",
-      "bytes": 144363
+      "path": "archivos/blancas-f83aa0efb6b8.bin",
+      "sha256": "f83aa0efb6b8eea318157a1cf0d66ef8df69908949b9665b1ea6f06454308598",
+      "bytes": 144739
     },
     "blancas.ko.json": {
       "path": "archivos/blancas.ko-a567b51aa9fb.bin",
@@ -199,9 +199,9 @@
       "bytes": 165792
     },
     "negras.json": {
-      "path": "archivos/negras-4b3d77f61a96.bin",
-      "sha256": "4b3d77f61a96740c1a10f3cfb5f7484b23e6e5613522523783d322c6540de422",
-      "bytes": 157329
+      "path": "archivos/negras-678cd39b7021.bin",
+      "sha256": "678cd39b7021175de384af7bd2cc4b7d848424c7389f712ddf642f40165ba1cf",
+      "bytes": 157844
     },
     "negras.ko.json": {
       "path": "archivos/negras.ko-f4be9f822a1b.bin",
