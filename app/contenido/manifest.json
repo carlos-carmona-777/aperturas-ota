@@ -1,8 +1,83 @@
 {
-  "version": 6,
+  "version": 7,
   "schema": 2,
-  "date": "2026-12-10",
+  "date": "2026-12-19",
   "files": {
+    "basico.ar.json": {
+      "path": "archivos/basico.ar-b26fb07157a6.bin",
+      "sha256": "b26fb07157a673c9682e67fcad14d7ae6665998652cbf4664a46bc25fcafcd25",
+      "bytes": 13671
+    },
+    "basico.de.json": {
+      "path": "archivos/basico.de-edb7f0f09a55.bin",
+      "sha256": "edb7f0f09a55ed4453545a03aa7e945e35524551d489f279a2c22e85b1496c8e",
+      "bytes": 13826
+    },
+    "basico.el.json": {
+      "path": "archivos/basico.el-89b937f3c8c8.bin",
+      "sha256": "89b937f3c8c8230771433a6bf6ce7348c563634e54b009ca589857e6b4386451",
+      "bytes": 15561
+    },
+    "basico.en.json": {
+      "path": "archivos/basico.en-ad024992732e.bin",
+      "sha256": "ad024992732e2c01436376a1f897e0b8aa82b8bc76cf45ad376683944aa5cd83",
+      "bytes": 12774
+    },
+    "basico.es-ES.json": {
+      "path": "archivos/basico.es-ES-2eb8d8cb85d9.bin",
+      "sha256": "2eb8d8cb85d963b4487b9f9baca210172c5a23361c84a632018952254fb1e2fa",
+      "bytes": 159
+    },
+    "basico.fr.json": {
+      "path": "archivos/basico.fr-dde5fa7a37ba.bin",
+      "sha256": "dde5fa7a37ba1a6470ab425c2ec6374cf9fa88a804b9835a469167d6b3cb91f8",
+      "bytes": 13515
+    },
+    "basico.it.json": {
+      "path": "archivos/basico.it-32d307dff870.bin",
+      "sha256": "32d307dff8700afbf95b24a5d5ea9a17c9817f09603925883b088b48a8e3b7fb",
+      "bytes": 12822
+    },
+    "basico.ja.json": {
+      "path": "archivos/basico.ja-ff77c21f09d0.bin",
+      "sha256": "ff77c21f09d0fc8ec1785eb6e9b71aa176254792a2971fa05126922ea9858934",
+      "bytes": 13434
+    },
+    "basico.json": {
+      "path": "archivos/basico-2127f1a0bd6d.bin",
+      "sha256": "2127f1a0bd6d9a4a4ada893544b9f9a2476cba9083f36288c8bef7cf9ef7f265",
+      "bytes": 17852
+    },
+    "basico.ko.json": {
+      "path": "archivos/basico.ko-a3fe139b5d2c.bin",
+      "sha256": "a3fe139b5d2c55a418a91e8cc0bcb52f2d0ed595051376c79980f02ad6a2bc9b",
+      "bytes": 13259
+    },
+    "basico.pl.json": {
+      "path": "archivos/basico.pl-8466fa7bee37.bin",
+      "sha256": "8466fa7bee37cedf23d7d7f2513e00fabad103ed41676e8f644cbb4d43a049dd",
+      "bytes": 13471
+    },
+    "basico.pt-BR.json": {
+      "path": "archivos/basico.pt-BR-74445a525ef1.bin",
+      "sha256": "74445a525ef181f7685e53212077957f984336744d7f998178ef754f9a6a393e",
+      "bytes": 12760
+    },
+    "basico.ru.json": {
+      "path": "archivos/basico.ru-63667fa7a0ee.bin",
+      "sha256": "63667fa7a0ee40337e5d6951814c9d38c3a566fc7d1a292496c791f680444b96",
+      "bytes": 15271
+    },
+    "basico.tr.json": {
+      "path": "archivos/basico.tr-e82aed30cf53.bin",
+      "sha256": "e82aed30cf53a5bdebc7ae4da4a58c356ca1270de26ba2e5fc3cf44b116aafd2",
+      "bytes": 12784
+    },
+    "basico.uk.json": {
+      "path": "archivos/basico.uk-36adbd8e05d0.bin",
+      "sha256": "36adbd8e05d0c9fd6eef3cc84c8894d882dff839357dc4f6db3a59738930b27c",
+      "bytes": 15131
+    },
     "blancas.ar.json": {
       "path": "archivos/blancas.ar-4da5df647d95.bin",
       "sha256": "4da5df647d95b24d1c142810a119d572ef22856c111da9e579692c7aec3838dc",
@@ -54,9 +129,9 @@
       "bytes": 136457
     },
     "blancas.pl.json": {
-      "path": "archivos/blancas.pl-0b209810dec0.bin",
-      "sha256": "0b209810dec0347bba1505abd217921623e5c88dcc47d6feb6f24d5e23a2cfe6",
-      "bytes": 140081
+      "path": "archivos/blancas.pl-d25da4bdaee8.bin",
+      "sha256": "d25da4bdaee8d64a82df0670ae0dff84e83fb2f62c6b18583e299e139b4bbd25",
+      "bytes": 140078
     },
     "blancas.pt-BR.json": {
       "path": "archivos/blancas.pt-BR-60538830ec3a.bin",
