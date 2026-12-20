@@ -39,6 +39,7 @@
       "id": "ludeum",
       "bundle": "com.carloscarmona.ludeum",
       "appStore": 6821357405,
+      "android": "com.carloscarmona.ludeum",
       "esquema": "ludeum",
       "nombre": "Ludéum",
       "tipo": {
@@ -82,6 +83,7 @@
       "id": "aperturas",
       "bundle": "com.carloscarmona.aperturas",
       "appStore": 6821350212,
+      "android": "com.carloscarmona.aperturas",
       "esquema": "aperturas",
       "nombre": "Aperturas",
       "tipo": {
@@ -163,6 +165,54 @@
       },
       "icono": "juegos/cartasyamigos.png",
       "color": "#A83C3C"
+    },
+    {
+      "id": "backgammon",
+      "bundle": "com.carloscarmona.backgammon",
+      "estado": "pronto",
+      "esquema": "backgammon",
+      "nombre": {
+        "es": "Backgammon",
+        "en": "Backgammon",
+        "el": "Τάβλι",
+        "tr": "Tavla"
+      },
+      "tipo": {
+        "es": "Aprende y juega",
+        "en": "Learn and play",
+        "fr": "Apprends et joue",
+        "de": "Lernen und spielen",
+        "it": "Impara e gioca",
+        "pt-BR": "Aprenda e jogue",
+        "ca": "Aprèn i juga",
+        "ja": "学んで遊ぶ",
+        "tr": "Öğren ve oyna",
+        "ru": "Учись и играй",
+        "pl": "Ucz się i graj",
+        "ar": "تعلّم والعب",
+        "el": "Μάθε και παίξε",
+        "ko": "배우고 즐겨요",
+        "uk": "Вчися і грай"
+      },
+      "texto": {
+        "es": "Aprende aperturas y tácticas de backgammon, y juega también Tavli.",
+        "en": "Learn backgammon openings and tactics, and play Tavli too.",
+        "fr": "Apprends les ouvertures et la tactique du backgammon, et joue aussi au Tavli.",
+        "de": "Lerne Backgammon-Eröffnungen und -Taktik und spiele auch Tavli.",
+        "it": "Impara aperture e tattiche del backgammon, e gioca anche a Tavli.",
+        "pt-BR": "Aprenda aberturas e táticas de gamão, e jogue também Tavli.",
+        "ca": "Aprèn obertures i tàctiques de backgammon, i juga també al Tavli.",
+        "ja": "バックギャモンのオープニングと戦術を学び、タヴリも遊べます。",
+        "tr": "Tavla açılışlarını ve taktiklerini öğren; Yunan Tavlisini de oyna.",
+        "ru": "Изучай дебюты и тактику бэкгаммона и играй в тавли.",
+        "pl": "Ucz się debiutów i taktyki backgammona, a do tego graj w tavli.",
+        "ar": "تعلّم افتتاحيات الطاولة وتكتيكاتها، والعب التافلي أيضًا.",
+        "el": "Μάθε ανοίγματα και τακτική στο τάβλι: Πόρτες, Πλακωτό και Φεύγα.",
+        "ko": "백개먼 오프닝과 전술을 배우고, 타블리도 즐겨요.",
+        "uk": "Вивчай дебюти й тактику бекгемону та грай ще й у тавлі."
+      },
+      "icono": "juegos/backgammon.png",
+      "color": "#1F5A30"
     }
   ]
 }
