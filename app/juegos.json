@@ -169,7 +169,7 @@
     {
       "id": "backgammon",
       "bundle": "com.carloscarmona.backgammon",
-      "estado": "pronto",
+      "appStore": 6829048555,
       "esquema": "backgammon",
       "nombre": {
         "es": "Backgammon",
@@ -210,6 +210,23 @@
         "el": "Μάθε ανοίγματα και τακτική στο τάβλι: Πόρτες, Πλακωτό και Φεύγα.",
         "ko": "백개먼 오프닝과 전술을 배우고, 타블리도 즐겨요.",
         "uk": "Вивчай дебюти й тактику бекгемону та грай ще й у тавлі."
+      },
+      "nota": {
+        "es": "Ya disponible",
+        "en": "Now available",
+        "fr": "Disponible maintenant",
+        "de": "Jetzt verfügbar",
+        "it": "Ora disponibile",
+        "pt-BR": "Já disponível",
+        "ca": "Ja disponible",
+        "ja": "配信開始",
+        "tr": "Artık yayında",
+        "ru": "Уже доступно",
+        "pl": "Już dostępna",
+        "ar": "متاح الآن",
+        "el": "Τώρα διαθέσιμο",
+        "ko": "지금 출시",
+        "uk": "Уже доступно"
       },
       "icono": "juegos/backgammon.png",
       "color": "#1F5A30"
